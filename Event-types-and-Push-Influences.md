@@ -1,4 +1,3 @@
-# Angel Script
 ## EventType
 > In official docs I found EventType BCCG_DUNG_MONSTER_KILLED, but which methods would have Event with this EventType?
 
