@@ -1,7 +1,6 @@
-# AngelScript References
 Here you can find AngelScript References I made for use in Hellcard Modding.
 
-## [Influence 001: character_influence_master.as](https://github.com/LudgerHennersdorf/hellcard-modding-reference/wiki/Infuence-001:-character_influence_master.as)
+# [Influence 001: character_influence_master.as](https://github.com/LudgerHennersdorf/hellcard-modding-reference/wiki/Infuence-001:-character_influence_master.as)
   - This influence should be added to a character `starter` artifact as `BCCGInfluencePushBehaviour`.
   - It will be invisible and controls other influences and interactions with specific cards.
 
@@ -13,4 +12,4 @@ Here you can find AngelScript References I made for use in Hellcard Modding.
 
   - You can enable debug messages by setting `debugMode` to true.
 
-## Influence 002:
+# Influence 002:
