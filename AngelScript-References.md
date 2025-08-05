@@ -6,9 +6,11 @@ Here you can find AngelScript References I made for use in Hellcard Modding.
   - It will be invisible and controls other influences and interactions with specific cards.
 
   - Functionality:
-  - When the player plays a card with `cardTag` tag, it pushes an influence with the tag `influenceTag` and the name `influenceName`.
-    - Amount pushed is based on card-channel-parameter `cardParam`.
-  - When a monster with the family name `monsterFamily` is killed, it pushes an influence with the tag `influenceTag` and the name `influenceName`.
-    - Amount pushed is based on `stacksOnKill` variable.
+    - When the player plays a card with `cardTag` tag, it pushes an influence with the tag `influenceTag` and the name `influenceName`.
+      - Amount pushed is based on card-channel-parameter `cardParam`.
+    - When a monster with the family name `monsterFamily` is killed, it pushes an influence with the tag `influenceTag` and the name `influenceName`.
+      - Amount pushed is based on `stacksOnKill` variable.
 
   - You can enable debug messages by setting `debugMode` to true.
+
+## Influence 002:
