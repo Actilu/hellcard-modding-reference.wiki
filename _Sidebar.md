@@ -4,18 +4,23 @@
   <li><a href="">Artifacts</a></li>
   <li><a href="">Card Icons</a></li>
   <li><a href="">Cards</a></li>
+    <ul>
+      <li><a href="https://github.com/LudgerHennersdorf/hellcard-modding-reference/wiki/Card-descriptions">Card Descriptions</a></li>
+      <li><a href="https://github.com/LudgerHennersdorf/hellcard-modding-reference/wiki/Keywords">Keywords</a></li>
+    </ul>
   <li><a href="">Characters</a></li>
   <li><a href="">Companions</a></li>
   <li><a href="">Emoticons</a></li>
   <li><a href="">Endless</a></li>
   <li><a href="">Influences</a></li>
     <ul>
-      <li><a href="https://github.com/LudgerHennersdorf/hellcard-modding-reference/wiki/AngelScript-References">AngelScript Influences</a>
+      <li><a href="https://github.com/LudgerHennersdorf/hellcard-modding-reference/wiki/AngelScript-References">AngelScript Influences</a></li>
         <ul>
           <li><a href="https://github.com/LudgerHennersdorf/hellcard-modding-reference/wiki/Infuence-001:-character_influence_master.as">Infuence 001: character_influence_master.as</a></li>
           <li>Influence 002:</li>
         </ul>
-  </li>
+      <li><a href="https://github.com/LudgerHennersdorf/hellcard-modding-reference/wiki/Event-types-and-Push-Influences">Event types and Push Influences</a></li>
+      <li><a href="https://github.com/LudgerHennersdorf/hellcard-modding-reference/wiki/Remove-influence-at-the-start-of-the-turn">Remove influence at the start of the turn</a></li>
     </ul>
   <li><a href="">Languages</a></li>
   <li><a href="">Locations</a></li>
