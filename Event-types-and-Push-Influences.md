@@ -1,3 +1,38 @@
+# Angel Script
+## EventType
+> In official docs I found EventType BCCG_DUNG_MONSTER_KILLED, but which methods would have Event with this EventType?
+
+Ill start with this one. As `EventType` is probably the answer to most of your questions.
+The [documentation on AngelScriptInfluences](https://github.com/ThingTrunkOfficial/hellcard-mod-support/blob/main/docs/AngelScriptInfluences.md#event-management) mentions Event management at the very bottom.
+
+With the mentioned method `int ProcessEvent(Event@ evt, BCCGInfluenceInstanceBase@ influence)` you can receive events and do stuff based on `EventType`.
+
+You could do something like this:
+
+```
+int ProcessEvent(Event@ evt, BCCGInfluenceInstanceBase@ influence)
+{
+    // get event type
+    EventType@ type = evt.GetEventType();
+
+    // check if event type is type you want to work with
+    if(type is @BCCG_DUNG_MONSTER_KILLED)
+    {
+        // check if your own character owns this influence ans is local player
+        BCCGBattleSomeonePlayedCardEvent@ card_evt = cast<BCCGBattleSomeonePlayedCardEvent>(evt);
+        BCCGCardContext@ cont = card_evt.GetContext();
+        BCCGCharacterObj@ character = cont.m_pCharInst;
+        if(character.GetId() != influence.GetLinkedCharacterId() 
+            || !character.IsOwnedByLocalPlayer())
+            return 1;
+        
+        // your logic implementation:
+    }
+
+    return 1;
+}
+```
+
 ## Event types and Push Influences
 > I want to push influence when some monster is killed
 
