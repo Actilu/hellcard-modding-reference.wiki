@@ -1,13 +1,28 @@
 <ul>
   <li><a href="https://github.com/LudgerHennersdorf/hellcard-modding-reference/wiki">Home</a></li>
-  <li><a href="https://github.com/LudgerHennersdorf/hellcard-modding-reference/wiki/AngelScript-References">AngelScript References</a>
-    <ul>
-      <li><a href="https://github.com/LudgerHennersdorf/hellcard-modding-reference/wiki/Infuence-001:-character_influence_master.as">Infuence 001: character_influence_master.as</a>
-      <li>Influence 002:</li>
-    </ul>
-  </li>
   <li><a href="https://github.com/LudgerHennersdorf/hellcard-modding-reference/wiki/Keywords">Keywords</a></li>
+  <li><a href="">Artifacts</a></li>
+  <li><a href="">Card Icons</a></li>
+  <li><a href="">Cards</a></li>
+  <li><a href="">Characters</a></li>
+  <li><a href="">Companions</a></li>
+  <li><a href="">Emoticons</a></li>
+  <li><a href="">Endless</a></li>
+  <li><a href="">Influences</a></li>
+    <ul>
+      <li><a href="https://github.com/LudgerHennersdorf/hellcard-modding-reference/wiki/AngelScript-References">AngelScript Influences</a>
+        <ul>
+          <li><a href="https://github.com/LudgerHennersdorf/hellcard-modding-reference/wiki/Infuence-001:-character_influence_master.as">Infuence 001: character_influence_master.as</a></li>
+          <li>Influence 002:</li>
+        </ul>
+  </li>
+    </ul>
+  <li><a href="">Languages</a></li>
+  <li><a href="">Locations</a></li>
+  <li><a href="">Monsters</a></li>
+  <li><a href="">Octopus Voicelines</a></li>
+  <li><a href="">Outfits</a></li>
+  <li><a href="">Textures</a></li>
+  <li><a href="">Torments</a></li>
+  <li><a href="">Voicelines</a></li>
 </ul>
-
-<li></li>
-<a href=""></a>
