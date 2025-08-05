@@ -1,4 +1,3 @@
-# Card Descriptions
 Information on [Language file content is also available on Github](https://github.com/ThingTrunkOfficial/hellcard-mod-support/blob/main/docs/Languages.md#language-files-content).
 - `\1` to `\8`: display the values from the specific card channel `P0` to `P7`
   - `\1` is Damage
