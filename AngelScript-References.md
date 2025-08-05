@@ -1,0 +1,1 @@
+Here you can find AngelScript References I made for use in Hellcard Modding.
