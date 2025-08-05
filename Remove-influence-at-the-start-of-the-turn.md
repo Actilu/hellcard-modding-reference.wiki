@@ -1,5 +1,3 @@
-# Remove influences at the start of the turn
-
 I would probably do something like this:
 
 ``` as
