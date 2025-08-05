@@ -1,4 +1,3 @@
-### Influence 001: character_influence_master.as
   - [Download or look at the code](https://github.com/LudgerHennersdorf/hellcard-modding-reference/blob/main/character_influence_master.as).
   - This influence should be added to a character `starter` artifact as `BCCGInfluencePushBehaviour`.
   - It will be invisible and controls other influences and interactions with specific cards.
