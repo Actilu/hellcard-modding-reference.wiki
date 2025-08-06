@@ -19,6 +19,7 @@
           <li><a href="https://github.com/LudgerHennersdorf/hellcard-modding-reference/wiki/Infuence-001:-character_influence_master.as">Infuence 001: character_influence_master.as</a></li>
           <li>Influence 002:</li>
         </ul>
+      <li><a href="https://github.com/LudgerHennersdorf/hellcard-modding-reference/wiki/Events">Events</a></li>
       <li><a href="https://github.com/LudgerHennersdorf/hellcard-modding-reference/wiki/Event-types-and-Push-Influences">Event types and Push Influences</a></li>
       <li><a href="https://github.com/LudgerHennersdorf/hellcard-modding-reference/wiki/Remove-influence-at-the-start-of-the-turn">Remove influence at the start of the turn</a></li>
     </ul>
