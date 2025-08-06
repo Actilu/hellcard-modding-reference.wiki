@@ -23,6 +23,9 @@
       <li><a href="https://github.com/LudgerHennersdorf/hellcard-modding-reference/wiki/Remove-influence-at-the-start-of-the-turn">Remove influence at the start of the turn</a></li>
     </ul>
   <li><a href="">Languages</a></li>
+  <ul>
+    <li><a href="https://github.com/LudgerHennersdorf/hellcard-modding-reference/wiki/Language-Files">Language Files - Common Questions</a></li>
+  </ul>
   <li><a href="">Locations</a></li>
   <li><a href="">Monsters</a></li>
   <li><a href="">Octopus Voicelines</a></li>
