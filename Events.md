@@ -1,63 +1,48 @@
-///////////////////////////////////////////////////////////////////////////////////////////////////////
-//-------------------------------- EVENTS ---------------------------------------------------------------
-///////////////////////////////////////////////////////////////////////////////////////////////////////
+There are 20 EventTypes that can be used by Influences.:
 
-//sends when player shows card, it defines that player started targetting
-EventType BCCG_BATTLE_SHOW_CARD;
+| EventType                                            | Description                                                             |
+| ---------------------------------------------------- | ----------------------------------------------------------------------- |
+|@BCCG_BATTLE_SHOW_CARD                     | Sends when player shows card, it defines that player started targetting |
+|@BCCG_BATTLE_SOMEONE_PLAYED_CARD           | Sends when player played card                                           |
+|@BCCG_INFLUENCE_ABOUT_TO_BE_REMOVED        | Sends when influence should be removed                                  |
+|@BCCG_INFLUENCE_PUSH_EVT                   | Sends when influence push method has been invoked                       |
+|@BCCG_DUNGEON_CONTROLLER_ENDED             | Sends when controller has ended                                         |
+|@BCCG_DUNG_MONSTER_KILLED                  | Sends when monster has been killed                                      |
+|@BCCG_CHAR_DUNG_COMPONENT_CARD_MOVED       | Sends when card has been moved                                          |
+|@BCCG_DUNG_CHARACTER_KILLED                | Sends when character has been killed                                    |
+|@BCCG_CHAR_DUNG_COMPONENT_CARD_ADDED       | Sends when card was added to character                                  |
+|@BCCG_CHAR_DUNG_COMPONENT_PARAM_CHANGED    | Sends when character params has been changed                            |
+|@BCCG_BATTLE_CARD_PLAYED                   | Sends when card was played                                              |
+|@BCCG_DUNGEON_CONTROLLER_STARTED           | Sends when controller has started                                       |
+|@BCCG_BATTLE_HIDE_CARD                     | Sends when player has hide the card                                     |
+|@BCCG_CHAR_DUNG_COMPONENT_DISCARD_SHUFFLED | Sends when character discarder or shuffled cards                        |
+|@BCCG_INFLUENCE_INSTANCE_CHANGED           | Sends when influence instance has been changed                          |
+|@BCCG_INFLUENCE_GROUP_CHANGED              | Sends when influence group has been changed                             |
+|@BCCG_INFLUENCE_INSTANCE_USED              | Sends when influence has been used                                      |
+|@BCCG_STUDY_COST_CHANGED                   | Sends when study cost has been changed                                  |
+|@BCCG_BATTLE_REQUEST_CARD_MOVE             | Sends when card has been moved                                          |
+|@BCCG_PROCESS_CARD_MOVE_REQUESTS_EVT       | Sends after card move                                                   |
 
-//sends when player played card
-EventType BCCG_BATTLE_SOMEONE_PLAYED_CARD;
+# Usage:
 
-//sends when influence should be removed
-EventType BCCG_INFLUENCE_ABOUT_TO_BE_REMOVED;
+``` as
+int ProcessEvent(Event@ evt, BCCGInfluenceInstanceBase@ influence)
+{
+  // Get current event type from event
+  EventType@ type = evt.GetEventType();
 
-//sends when influence push method has been invoked
-EventType BCCG_INFLUENCE_PUSH_EVT;
-
-//sends when controller has ended
-EventType BCCG_DUNGEON_CONTROLLER_ENDED;
-
-//sends when monster has been killed
-EventType BCCG_DUNG_MONSTER_KILLED;
-
-//sends when card has been moved
-EventType BCCG_CHAR_DUNG_COMPONENT_CARD_MOVED;
-
-//sends when character has been killed
-EventType BCCG_DUNG_CHARACTER_KILLED;
-
-//sends when card was added to character
-EventType BCCG_CHAR_DUNG_COMPONENT_CARD_ADDED;
-
-//sends when character params has been changed
-EventType BCCG_CHAR_DUNG_COMPONENT_PARAM_CHANGED;
-
-//sends when card was played
-EventType BCCG_BATTLE_CARD_PLAYED;
-
-//sends when controller has started
-EventType BCCG_DUNGEON_CONTROLLER_STARTED;
-
-//sends when player has hide the card
-EventType BCCG_BATTLE_HIDE_CARD;
-
-//sends when character discarder or shuffled cards
-EventType BCCG_CHAR_DUNG_COMPONENT_DISCARD_SHUFFLED;
-
-//sends when influence instance has been changed
-EventType BCCG_INFLUENCE_INSTANCE_CHANGED;
-
-//sends when influence group has been changed
-EventType BCCG_INFLUENCE_GROUP_CHANGED;
-
-//sends when influence has been used
-EventType BCCG_INFLUENCE_INSTANCE_USED;
-
-//sends when study cost has been changed
-EventType BCCG_STUDY_COST_CHANGED;
-
-//sends when card has been moved
-EventType BCCG_BATTLE_REQUEST_CARD_MOVE;
-
-//sends after card move
-EventType BCCG_PROCESS_CARD_MOVE_REQUESTS_EVT;
+  // Check if event type is the one you want
+  if(type is @BCCG_BATTLE_SOMEONE_PLAYED_CARD)
+  {
+    // Check if player has the influence and is local player
+    BCCGBattleSomeonePlayedCardEvent@ card_evt = cast<BCCGBattleSomeonePlayedCardEvent>(evt);
+    BCCGCardContext@ cont = card_evt.GetContext();
+    BCCGCharacterObj@ character = cont.m_pCharInst;
+    if(character.GetId() != influence.GetLinkedCharacterId() 
+        || !character.IsOwnedByLocalPlayer())
+        return 1;
+    
+    // Do stuff here:
+  }
+}
+```
