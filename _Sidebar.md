@@ -7,6 +7,7 @@
     <ul>
       <li><a href="https://github.com/LudgerHennersdorf/hellcard-modding-reference/wiki/Card-descriptions">Card Descriptions</a></li>
       <li><a href="https://github.com/LudgerHennersdorf/hellcard-modding-reference/wiki/Keywords">Keywords</a></li>
+      <li><a href="https://github.com/Actilu/hellcard-modding-reference/wiki/Replace-Existing-Card">Replace Existing Card</a></li>
     </ul>
   <li><a href="">Characters</a></li>
   <li><a href="">Companions</a></li>
@@ -35,3 +36,4 @@
   <li><a href="">Torments</a></li>
   <li><a href="">Voicelines</a></li>
 </ul>
+
