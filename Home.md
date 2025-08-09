@@ -1,5 +1,3 @@
-Welcome to the hellcard-modding-reference wiki!
-
 <ul>
   <li><a href="https://github.com/LudgerHennersdorf/hellcard-modding-reference/wiki">Home</a></li>
   <li><a href="https://github.com/LudgerHennersdorf/hellcard-modding-reference/wiki/Keywords">Keywords</a></li>
@@ -9,6 +7,7 @@ Welcome to the hellcard-modding-reference wiki!
     <ul>
       <li><a href="https://github.com/LudgerHennersdorf/hellcard-modding-reference/wiki/Card-descriptions">Card Descriptions</a></li>
       <li><a href="https://github.com/LudgerHennersdorf/hellcard-modding-reference/wiki/Keywords">Keywords</a></li>
+      <li><a href="https://github.com/Actilu/hellcard-modding-reference/wiki/Replace-Existing-Card">Replace Existing Card</a></li>
     </ul>
   <li><a href="">Characters</a></li>
   <li><a href="">Companions</a></li>
@@ -21,10 +20,14 @@ Welcome to the hellcard-modding-reference wiki!
           <li><a href="https://github.com/LudgerHennersdorf/hellcard-modding-reference/wiki/Infuence-001:-character_influence_master.as">Infuence 001: character_influence_master.as</a></li>
           <li>Influence 002:</li>
         </ul>
+      <li><a href="https://github.com/LudgerHennersdorf/hellcard-modding-reference/wiki/Events">Events</a></li>
       <li><a href="https://github.com/LudgerHennersdorf/hellcard-modding-reference/wiki/Event-types-and-Push-Influences">Event types and Push Influences</a></li>
       <li><a href="https://github.com/LudgerHennersdorf/hellcard-modding-reference/wiki/Remove-influence-at-the-start-of-the-turn">Remove influence at the start of the turn</a></li>
     </ul>
   <li><a href="">Languages</a></li>
+  <ul>
+    <li><a href="https://github.com/LudgerHennersdorf/hellcard-modding-reference/wiki/Language-Files">Language Files - Common Questions</a></li>
+  </ul>
   <li><a href="">Locations</a></li>
   <li><a href="">Monsters</a></li>
   <li><a href="">Octopus Voicelines</a></li>
@@ -33,3 +36,4 @@ Welcome to the hellcard-modding-reference wiki!
   <li><a href="">Torments</a></li>
   <li><a href="">Voicelines</a></li>
 </ul>
+
