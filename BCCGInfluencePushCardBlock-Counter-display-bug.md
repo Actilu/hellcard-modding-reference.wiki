@@ -1,4 +1,4 @@
-**The displayed counter does not update correctly when using `BCCGInfluencePushCardBlock`:**
+**The displayed counter does not update correctly when using `BCCGInfluencePushCardBlock` and not using the default counter:**
 
 It seems to be always one step behind the current counter in code.
 
